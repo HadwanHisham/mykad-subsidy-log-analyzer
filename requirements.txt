@@ -1,0 +1,2 @@
+# Only needed for drag and drop in the desktop app; everything else uses the standard library.
+tkinterdnd2
